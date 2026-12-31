@@ -21,8 +21,8 @@
 <p>Dữ liệu này không được gửi cho chúng tôi. Nếu bạn bật sao lưu máy (ví dụ iCloud), nó có thể nằm trong bản sao lưu do Apple hoặc Google quản lý theo tài khoản của bạn.</p>
 <h2>2. Dữ liệu được gửi qua mạng</h2>
 <p>App dùng dịch vụ <strong>EAS Update của Expo</strong> để nhận món mới và bản sửa lỗi. Khi hỏi có bản mới không, app gửi cho Expo:</p>
-<ul><li>phiên bản app và hệ điều hành;</li><li>một mã ngẫu nhiên của lần cài app, không chứa tên, email hay thông tin trong tủ;</li><li>địa chỉ mạng (IP), như mọi kết nối internet.</li></ul>
-<p>Thông tin này chỉ dùng để gửi đúng bản cập nhật và biết bản cập nhật có chạy ổn không. Xem thêm <a href="https://expo.dev/privacy">chính sách của Expo</a>.</p>
+<ul><li>phiên bản app, bản cập nhật đang dùng và hệ điều hành;</li><li>một mã ngẫu nhiên của lần cài app, không chứa tên, email hay thông tin trong tủ;</li><li>nội dung lỗi và mã bản cập nhật bị lỗi, nếu lần trước app không mở lên được;</li><li>địa chỉ mạng (IP), như mọi kết nối internet.</li></ul>
+<p>Expo lưu các thông tin này thay cho chúng tôi, chỉ để gửi đúng bản cập nhật, đếm số lần cài và biết bản cập nhật có chạy ổn không. Xem thêm <a href="https://expo.dev/privacy">chính sách của Expo</a>.</p>
 <h2>3. Quyền app xin</h2>
 <table><thead><tr><th scope="col">Quyền</th><th scope="col">Dùng để</th><th scope="col">Dữ liệu đi đâu</th></tr></thead><tbody><tr><td data-label="Quyền">Máy ảnh</td><td data-label="Dùng để">Chụp hóa đơn</td><td data-label="Dữ liệu đi đâu">Đọc trên máy. Ảnh tạm bị xóa khi bạn đóng màn quét</td></tr><tr><td data-label="Quyền">Ảnh</td><td data-label="Dùng để">Đọc ảnh hóa đơn bạn chọn</td><td data-label="Dữ liệu đi đâu">Đọc trên máy. Ảnh gốc trong thư viện giữ nguyên</td></tr><tr><td data-label="Quyền">Thông báo</td><td data-label="Dùng để">Nhắc hạn dùng, đi chợ, hẹn giờ nấu</td><td data-label="Dữ liệu đi đâu">Hẹn ngay trên máy</td></tr></tbody></table>
 <p>Quyền nào cũng tùy bạn. Không cho phép thì các phần khác vẫn dùng được, và bạn đổi lại lúc nào cũng được trong Cài đặt của máy.</p>
@@ -50,8 +50,8 @@
 <p>This data is not sent to us. If you back up your device (for example with iCloud), it may be part of a backup that Apple or Google manages under your account.</p>
 <h2>2. Data sent over the network</h2>
 <p>The app uses <strong>Expo’s EAS Update</strong> service to receive new recipes and fixes. When it checks for an update, it sends Expo:</p>
-<ul><li>the app version and operating system;</li><li>a random code for this installation, which contains no name, email or fridge data;</li><li>your network (IP) address, as with any internet connection.</li></ul>
-<p>This is used only to deliver the right update and to know whether updates work properly. See <a href="https://expo.dev/privacy">Expo’s privacy policy</a>.</p>
+<ul><li>the app version, the update in use and the operating system;</li><li>a random code for this installation, which contains no name, email or fridge data;</li><li>the error text and the ID of the failed update, if the app couldn’t open last time;</li><li>your network (IP) address, as with any internet connection.</li></ul>
+<p>Expo stores this on our behalf, only to deliver the right update, count installations and know whether updates work properly. See <a href="https://expo.dev/privacy">Expo’s privacy policy</a>.</p>
 <h2>3. Permissions</h2>
 <table><thead><tr><th scope="col">Permission</th><th scope="col">Used for</th><th scope="col">Where the data goes</th></tr></thead><tbody><tr><td data-label="Permission">Camera</td><td data-label="Used for">Taking a photo of a receipt</td><td data-label="Where the data goes">Read on your device. The temporary photo is deleted when you close the scan screen</td></tr><tr><td data-label="Permission">Photos</td><td data-label="Used for">Reading a receipt photo you pick</td><td data-label="Where the data goes">Read on your device. The original stays in your library</td></tr><tr><td data-label="Permission">Notifications</td><td data-label="Used for">Expiry and shopping reminders, cooking timers</td><td data-label="Where the data goes">Scheduled on your device</td></tr></tbody></table>
 <p>Every permission is optional. The rest of the app works without them, and you can change them any time in your device settings.</p>
